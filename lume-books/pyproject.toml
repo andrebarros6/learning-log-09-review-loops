@@ -1,0 +1,13 @@
+[project]
+name = "lume-books"
+version = "0.4.0"
+description = "Torrefação Lume's books: invoices, reminders, the overdue report."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

@@ -1,0 +1,258 @@
+invoice,date,cafe,lines,delivery_eur,total_eur,paid_on
+LUM-2026-0001,2026-07-01,Café Ponte,Casa 6 kg @ 21; Ribeira 3 kg @ 25,0,201,2026-07-25
+LUM-2026-0002,2026-07-01,Miradouro,Casa 3 kg @ 21; Ethiopia Sidama 2 kg @ 30,0,123,2026-07-17
+LUM-2026-0003,2026-07-01,Casa Bonjardim,Casa 8 kg @ 21,0,168,2026-07-01
+LUM-2026-0004,2026-07-01,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 4 kg @ 25,0,163,2026-07-13
+LUM-2026-0005,2026-07-01,Pão de Cima,Casa 4 kg @ 21,0,84,2026-07-10
+LUM-2026-0006,2026-07-01,Café Vinte,Casa 6 kg @ 21,0,126,2026-07-09
+LUM-2026-0007,2026-07-01,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-07-11
+LUM-2026-0008,2026-07-01,Estação,Casa 10 kg @ 21; Ribeira 2 kg @ 25,0,260,2026-07-14
+LUM-2026-0009,2026-07-01,Grão Fino,Ribeira 4 kg @ 25; Ethiopia Sidama 2 kg @ 30,0,160,2026-07-04
+LUM-2026-0010,2026-07-01,Mercado 23,Casa 5 kg @ 21,0,105,2026-07-08
+LUM-2026-0011,2026-07-08,Café Ponte,Casa 5 kg @ 21; Ribeira 2 kg @ 25,0,155,2026-08-07
+LUM-2026-0012,2026-07-08,Ponte Nova,Casa 6 kg @ 21,0,126,2026-07-16
+LUM-2026-0013,2026-07-08,Miradouro,Casa 3 kg @ 21; Ethiopia Sidama 1 kg @ 30,0,93,2026-07-23
+LUM-2026-0014,2026-07-08,Casa Bonjardim,Casa 7 kg @ 21,0,147,2026-07-08
+LUM-2026-0015,2026-07-08,Leitaria Aurora,Casa 2 kg @ 21; Ribeira 3 kg @ 25,0,117,2026-07-16
+LUM-2026-0016,2026-07-08,Pão de Cima,Casa 3 kg @ 21,0,63,2026-07-17
+LUM-2026-0017,2026-07-08,Café Vinte,Casa 6 kg @ 21,0,126,2026-07-13
+LUM-2026-0018,2026-07-08,Tasca do Rio,Casa 4 kg @ 21,0,84,2026-07-15
+LUM-2026-0019,2026-07-08,Estação,Casa 9 kg @ 21; Ribeira 2 kg @ 25,0,239,2026-07-22
+LUM-2026-0020,2026-07-08,Grão Fino,Ribeira 3 kg @ 25; Ethiopia Sidama 2 kg @ 30,0,135,2026-07-10
+LUM-2026-0021,2026-07-08,Mercado 23,Casa 4 kg @ 21,0,84,2026-07-20
+LUM-2026-0022,2026-07-08,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-07-15
+LUM-2026-0023,2026-07-15,Café Ponte,Casa 7 kg @ 21; Ribeira 2 kg @ 25,0,197,2026-08-06
+LUM-2026-0024,2026-07-15,Ponte Nova,Casa 6 kg @ 21,0,126,2026-07-20
+LUM-2026-0025,2026-07-15,Miradouro,Casa 3 kg @ 21; Ethiopia Sidama 2 kg @ 30,0,123,2026-07-25
+LUM-2026-0026,2026-07-15,Casa Bonjardim,Casa 8 kg @ 21,0,168,2026-07-15
+LUM-2026-0027,2026-07-15,Leitaria Aurora,Casa 4 kg @ 21; Ribeira 4 kg @ 25,0,184,2026-07-29
+LUM-2026-0028,2026-07-15,Pão de Cima,Casa 4 kg @ 21,0,84,2026-07-27
+LUM-2026-0029,2026-07-15,Café Vinte,Casa 7 kg @ 21,0,147,2026-07-18
+LUM-2026-0030,2026-07-15,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-07-22
+LUM-2026-0031,2026-07-15,Estação,Casa 10 kg @ 21; Ribeira 2 kg @ 25,0,260,2026-07-27
+LUM-2026-0032,2026-07-15,Grão Fino,Ribeira 3 kg @ 25; Ethiopia Sidama 1 kg @ 30,0,105,2026-07-19
+LUM-2026-0033,2026-07-15,Mercado 23,Casa 4 kg @ 21,0,84,2026-07-25
+LUM-2026-0034,2026-07-15,Sal & Brasa,Casa 4 kg @ 21,6,90,2026-07-22
+LUM-2026-0035,2026-07-22,Café Ponte,Casa 7 kg @ 21; Ribeira 1 kg @ 25,0,172,2026-08-18
+LUM-2026-0036,2026-07-22,Ponte Nova,Casa 6 kg @ 21,0,126,2026-08-03
+LUM-2026-0037,2026-07-22,Miradouro,Casa 5 kg @ 21; Ethiopia Sidama 2 kg @ 30,0,165,2026-08-03
+LUM-2026-0038,2026-07-22,Casa Bonjardim,Casa 9 kg @ 21,0,189,2026-07-22
+LUM-2026-0039,2026-07-22,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 2 kg @ 25,0,113,2026-08-02
+LUM-2026-0040,2026-07-22,Pão de Cima,Casa 4 kg @ 21,0,84,2026-08-02
+LUM-2026-0041,2026-07-22,Café Vinte,Casa 7 kg @ 21,0,147,2026-07-30
+LUM-2026-0042,2026-07-22,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-07-30
+LUM-2026-0043,2026-07-22,Grão Fino,Ribeira 3 kg @ 25; Ethiopia Sidama 2 kg @ 30,0,135,2026-07-24
+LUM-2026-0044,2026-07-22,Mercado 23,Casa 4 kg @ 21,0,84,2026-07-29
+LUM-2026-0045,2026-07-22,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-07-29
+LUM-2026-0046,2026-07-29,Café Ponte,Casa 7 kg @ 21; Ribeira 1 kg @ 25,0,172,2026-08-18
+LUM-2026-0047,2026-07-29,Ponte Nova,Casa 5 kg @ 21,0,105,2026-08-07
+LUM-2026-0048,2026-07-29,Miradouro,Casa 5 kg @ 21; Ethiopia Sidama 1 kg @ 30,0,135,2026-08-11
+LUM-2026-0049,2026-07-29,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 3 kg @ 25,0,138,2026-08-07
+LUM-2026-0050,2026-07-29,Pão de Cima,Casa 4 kg @ 21,0,84,2026-08-09
+LUM-2026-0051,2026-07-29,Café Vinte,Casa 6 kg @ 21,0,126,2026-08-06
+LUM-2026-0052,2026-07-29,Tasca do Rio,Casa 4 kg @ 21,0,84,2026-08-05
+LUM-2026-0053,2026-07-29,Estação,Casa 10 kg @ 21; Ribeira 2 kg @ 25,0,260,2026-08-12
+LUM-2026-0054,2026-07-29,Grão Fino,Ribeira 2 kg @ 25; Ethiopia Sidama 2 kg @ 30,0,110,2026-08-01
+LUM-2026-0055,2026-07-29,Mercado 23,Casa 5 kg @ 21,0,105,2026-08-11
+LUM-2026-0056,2026-07-29,Sal & Brasa,Casa 6 kg @ 21,6,132,2026-08-06
+LUM-2026-0057,2026-08-05,Café Ponte,Casa 6 kg @ 21; Ribeira 2 kg @ 25,0,176,2026-09-01
+LUM-2026-0058,2026-08-05,Ponte Nova,Casa 6 kg @ 21,0,126,2026-08-17
+LUM-2026-0059,2026-08-05,Miradouro,Casa 5 kg @ 21; Ethiopia Sidama 1 kg @ 30,0,135,2026-08-15
+LUM-2026-0060,2026-08-05,Casa Bonjardim,Casa 8 kg @ 21,0,168,2026-08-05
+LUM-2026-0061,2026-08-05,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 3 kg @ 25,0,138,2026-08-17
+LUM-2026-0062,2026-08-05,Café Vinte,Casa 6 kg @ 21,0,126,2026-08-10
+LUM-2026-0063,2026-08-05,Tasca do Rio,Casa 4 kg @ 21,0,84,2026-08-12
+LUM-2026-0064,2026-08-05,Estação,Casa 10 kg @ 21; Ribeira 2 kg @ 25,0,260,2026-08-17
+LUM-2026-0065,2026-08-05,Grão Fino,Ribeira 3 kg @ 25; Ethiopia Sidama 1 kg @ 30,0,105,2026-08-12
+LUM-2026-0066,2026-08-05,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-08-10
+LUM-2026-0067,2026-08-12,Ponte Nova,Casa 5 kg @ 21,0,105,2026-08-23
+LUM-2026-0068,2026-08-12,Miradouro,Casa 4 kg @ 21; Ethiopia Sidama 1 kg @ 30,0,114,2026-08-27
+LUM-2026-0069,2026-08-12,Casa Bonjardim,Casa 9 kg @ 21,0,189,2026-08-12
+LUM-2026-0070,2026-08-12,Leitaria Aurora,Casa 4 kg @ 21; Ribeira 3 kg @ 25,0,159,2026-08-21
+LUM-2026-0071,2026-08-12,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-08-17
+LUM-2026-0072,2026-08-12,Estação,Casa 10 kg @ 21; Ribeira 2 kg @ 25,0,260,2026-08-25
+LUM-2026-0073,2026-08-12,Grão Fino,Ribeira 2 kg @ 25; Ethiopia Sidama 1 kg @ 30,0,80,2026-08-17
+LUM-2026-0074,2026-08-12,Mercado 23,Casa 5 kg @ 21,0,105,2026-08-24
+LUM-2026-0075,2026-08-12,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-08-20
+LUM-2026-0076,2026-08-19,Café Ponte,Casa 6 kg @ 21; Ribeira 2 kg @ 25,0,176,2026-09-16
+LUM-2026-0077,2026-08-19,Ponte Nova,Casa 4 kg @ 21,0,84,2026-08-30
+LUM-2026-0078,2026-08-19,Miradouro,Casa 4 kg @ 21; Ethiopia Sidama 2 kg @ 30,0,144,2026-09-02
+LUM-2026-0079,2026-08-19,Casa Bonjardim,Casa 9 kg @ 21,0,189,2026-08-19
+LUM-2026-0080,2026-08-19,Leitaria Aurora,Casa 2 kg @ 21; Ribeira 3 kg @ 25,0,117,2026-08-29
+LUM-2026-0081,2026-08-19,Café Vinte,Casa 6 kg @ 21,0,126,2026-08-23
+LUM-2026-0082,2026-08-19,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-08-26
+LUM-2026-0083,2026-08-19,Mercado 23,Casa 5 kg @ 21,0,105,2026-08-26
+LUM-2026-0084,2026-08-19,Sal & Brasa,Casa 4 kg @ 21,6,90,2026-08-24
+LUM-2026-0085,2026-08-26,Café Ponte,Casa 5 kg @ 21; Ribeira 2 kg @ 25,0,155,2026-09-15
+LUM-2026-0086,2026-08-26,Ponte Nova,Casa 6 kg @ 21,0,126,2026-09-03
+LUM-2026-0087,2026-08-26,Miradouro,Casa 4 kg @ 21; Ethiopia Sidama 1 kg @ 30,0,114,2026-09-08
+LUM-2026-0088,2026-08-26,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 3 kg @ 25,0,138,2026-09-08
+LUM-2026-0089,2026-08-26,Café Vinte,Casa 6 kg @ 21,0,126,2026-09-03
+LUM-2026-0090,2026-08-26,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-09-04
+LUM-2026-0091,2026-08-26,Estação,Casa 11 kg @ 21; Ribeira 2 kg @ 25,0,281,2026-09-08
+LUM-2026-0092,2026-08-26,Grão Fino,Ribeira 3 kg @ 25; Ethiopia Sidama 1 kg @ 30,0,105,2026-09-02
+LUM-2026-0093,2026-08-26,Mercado 23,Casa 4 kg @ 21,0,84,2026-09-02
+LUM-2026-0094,2026-08-26,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-09-06
+LUM-2026-0095,2026-09-02,Café Ponte,Casa 5 kg @ 21; Ribeira 1 kg @ 25,0,130,2026-10-02
+LUM-2026-0096,2026-09-02,Miradouro,Casa 4 kg @ 21; Kenya Kiambu 1 kg @ 30,0,114,2026-09-18
+LUM-2026-0097,2026-09-02,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 4 kg @ 25,0,163,2026-09-15
+LUM-2026-0098,2026-09-02,Pão de Cima,Casa 4 kg @ 21,0,84,2026-09-13
+LUM-2026-0099,2026-09-02,Café Vinte,Casa 6 kg @ 21,0,126,2026-09-07
+LUM-2026-0100,2026-09-02,Grão Fino,Ribeira 3 kg @ 25; Kenya Kiambu 1 kg @ 30,0,105,2026-09-08
+LUM-2026-0101,2026-09-02,Mercado 23,Casa 5 kg @ 21,0,105,2026-09-10
+LUM-2026-0102,2026-09-02,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-09-08
+LUM-2026-0103,2026-09-09,Café Ponte,Casa 7 kg @ 21; Ribeira 1 kg @ 25,0,172,2026-10-05
+LUM-2026-0104,2026-09-09,Ponte Nova,Casa 6 kg @ 21,0,126,2026-09-18
+LUM-2026-0105,2026-09-09,Miradouro,Casa 4 kg @ 21; Kenya Kiambu 1 kg @ 30,0,114,2026-09-20
+LUM-2026-0106,2026-09-09,Casa Bonjardim,Casa 8 kg @ 21,0,168,2026-09-09
+LUM-2026-0107,2026-09-09,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 2 kg @ 25,0,113,2026-09-18
+LUM-2026-0108,2026-09-09,Pão de Cima,Casa 3 kg @ 21,0,63,2026-09-21
+LUM-2026-0109,2026-09-09,Café Vinte,Casa 5 kg @ 21,0,105,2026-09-18
+LUM-2026-0110,2026-09-09,Tasca do Rio,Casa 4 kg @ 21,0,84,2026-09-14
+LUM-2026-0111,2026-09-09,Estação,Casa 11 kg @ 21; Ribeira 2 kg @ 25,0,281,2026-09-22
+LUM-2026-0112,2026-09-09,Grão Fino,Ribeira 3 kg @ 25; Kenya Kiambu 2 kg @ 30,0,135,2026-09-14
+LUM-2026-0113,2026-09-09,Mercado 23,Casa 5 kg @ 21,0,105,2026-09-18
+LUM-2026-0114,2026-09-09,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-09-15
+LUM-2026-0115,2026-09-16,Café Ponte,Casa 6 kg @ 21; Ribeira 2 kg @ 25,0,176,2026-11-02
+LUM-2026-0116,2026-09-16,Ponte Nova,Casa 6 kg @ 21,0,126,2026-09-24
+LUM-2026-0117,2026-09-16,Miradouro,Casa 4 kg @ 21; Kenya Kiambu 1 kg @ 30,0,114,2026-09-29
+LUM-2026-0118,2026-09-16,Casa Bonjardim,Casa 8 kg @ 21,0,168,2026-09-16
+LUM-2026-0119,2026-09-16,Leitaria Aurora,Casa 4 kg @ 21; Ribeira 3 kg @ 25,0,159,2026-09-26
+LUM-2026-0120,2026-09-16,Pão de Cima,Casa 3 kg @ 21,0,63,2026-09-28
+LUM-2026-0121,2026-09-16,Café Vinte,Casa 6 kg @ 21,0,126,2026-09-21
+LUM-2026-0122,2026-09-16,Tasca do Rio,Casa 3 kg @ 21,0,63,2026-09-24
+LUM-2026-0123,2026-09-16,Estação,Casa 10 kg @ 21; Ribeira 1 kg @ 25,0,235,2026-09-30
+LUM-2026-0124,2026-09-16,Grão Fino,Ribeira 3 kg @ 25; Kenya Kiambu 2 kg @ 30,0,135,2026-09-23
+LUM-2026-0125,2026-09-16,Mercado 23,Casa 5 kg @ 21,0,105,2026-09-25
+LUM-2026-0126,2026-09-16,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-09-22
+LUM-2026-0127,2026-09-23,Café Ponte,Casa 6 kg @ 21; Ribeira 2 kg @ 25,0,176,2026-10-20
+LUM-2026-0128,2026-09-23,Ponte Nova,Casa 6 kg @ 21,0,126,2026-09-29
+LUM-2026-0129,2026-09-23,Miradouro,Casa 4 kg @ 21; Kenya Kiambu 2 kg @ 30,0,144,2026-10-09
+LUM-2026-0130,2026-09-23,Casa Bonjardim,Casa 8 kg @ 21,0,168,2026-09-23
+LUM-2026-0131,2026-09-23,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 3 kg @ 25,0,138,2026-10-03
+LUM-2026-0132,2026-09-23,Pão de Cima,Casa 4 kg @ 21,0,84,2026-09-29
+LUM-2026-0133,2026-09-23,Café Vinte,Casa 7 kg @ 21,0,147,2026-09-28
+LUM-2026-0134,2026-09-23,Estação,Casa 10 kg @ 21; Ribeira 3 kg @ 25,0,285,2026-10-07
+LUM-2026-0135,2026-09-23,Grão Fino,Ribeira 3 kg @ 25; Kenya Kiambu 2 kg @ 30,0,135,2026-09-26
+LUM-2026-0136,2026-09-23,Mercado 23,Casa 6 kg @ 21,0,126,2026-10-05
+LUM-2026-0137,2026-09-23,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-10-02
+LUM-2026-0138,2026-09-30,Café Ponte,Casa 6 kg @ 21; Ribeira 2 kg @ 25,0,176,2026-10-27
+LUM-2026-0139,2026-09-30,Ponte Nova,Casa 5 kg @ 21,0,105,2026-10-12
+LUM-2026-0140,2026-09-30,Miradouro,Casa 5 kg @ 21; Kenya Kiambu 1 kg @ 30,0,135,2026-10-13
+LUM-2026-0141,2026-09-30,Casa Bonjardim,Casa 7 kg @ 21,0,147,2026-09-30
+LUM-2026-0142,2026-09-30,Leitaria Aurora,Casa 3 kg @ 21; Ribeira 2 kg @ 25,0,113,2026-10-14
+LUM-2026-0143,2026-09-30,Pão de Cima,Casa 3 kg @ 21,0,63,2026-10-10
+LUM-2026-0144,2026-09-30,Café Vinte,Casa 6 kg @ 21,0,126,2026-10-07
+LUM-2026-0145,2026-09-30,Tasca do Rio,Casa 2 kg @ 21,0,42,2026-10-04
+LUM-2026-0146,2026-09-30,Estação,Casa 9 kg @ 21; Ribeira 3 kg @ 25,0,264,
+LUM-2026-0147,2026-09-30,Grão Fino,Ribeira 3 kg @ 25; Kenya Kiambu 2 kg @ 30,0,135,2026-10-02
+LUM-2026-0148,2026-09-30,Mercado 23,Casa 5 kg @ 21,0,105,2026-10-11
+LUM-2026-0149,2026-09-30,Sal & Brasa,Casa 5 kg @ 21,6,111,2026-10-07
+LUM-2026-0150,2026-10-07,Café Ponte,Casa 6 kg @ 22; Ribeira 2 kg @ 26,0,184,
+LUM-2026-0151,2026-10-07,Ponte Nova,Casa 5 kg @ 22,0,110,2026-10-15
+LUM-2026-0152,2026-10-07,Miradouro,Casa 4 kg @ 22; Kenya Kiambu 1 kg @ 30,0,118,2026-10-17
+LUM-2026-0153,2026-10-07,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-10-07
+LUM-2026-0154,2026-10-07,Leitaria Aurora,Casa 4 kg @ 22; Ribeira 3 kg @ 26,0,166,2026-10-18
+LUM-2026-0155,2026-10-07,Pão de Cima,Casa 3 kg @ 22,0,66,2026-10-18
+LUM-2026-0156,2026-10-07,Café Vinte,Casa 6 kg @ 22,0,132,2026-10-13
+LUM-2026-0157,2026-10-07,Estação,Casa 10 kg @ 22; Ribeira 1 kg @ 26,0,246,2026-10-20
+LUM-2026-0158,2026-10-07,Grão Fino,Ribeira 3 kg @ 26; Kenya Kiambu 3 kg @ 30,0,168,2026-10-14
+LUM-2026-0159,2026-10-07,Mercado 23,Casa 4 kg @ 22,0,88,2026-10-16
+LUM-2026-0160,2026-10-07,Sal & Brasa,Casa 5 kg @ 22,6,116,2026-10-14
+LUM-2026-0161,2026-10-14,Café Ponte,Casa 7 kg @ 22; Ribeira 2 kg @ 26,0,206,
+LUM-2026-0162,2026-10-14,Ponte Nova,Casa 4 kg @ 22,0,88,2026-10-25
+LUM-2026-0163,2026-10-14,Miradouro,Casa 4 kg @ 22; Kenya Kiambu 1 kg @ 30,0,118,2026-10-24
+LUM-2026-0164,2026-10-14,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-10-14
+LUM-2026-0165,2026-10-14,Pão de Cima,Casa 5 kg @ 22,0,110,2026-10-26
+LUM-2026-0166,2026-10-14,Café Vinte,Casa 6 kg @ 22,0,132,2026-10-22
+LUM-2026-0167,2026-10-14,Tasca do Rio,Casa 3 kg @ 22,0,66,2026-10-18
+LUM-2026-0168,2026-10-14,Estação,Casa 10 kg @ 22; Ribeira 2 kg @ 26,0,272,2026-10-27
+LUM-2026-0169,2026-10-14,Grão Fino,Ribeira 3 kg @ 26; Kenya Kiambu 2 kg @ 30,0,138,2026-10-18
+LUM-2026-0170,2026-10-14,Mercado 23,Casa 6 kg @ 22,0,132,2026-10-26
+LUM-2026-0171,2026-10-14,Sal & Brasa,Casa 5 kg @ 22,6,116,2026-10-20
+LUM-2026-0172,2026-10-21,Café Ponte,Casa 6 kg @ 22; Ribeira 1 kg @ 26,0,158,2026-11-18
+LUM-2026-0173,2026-10-21,Ponte Nova,Casa 5 kg @ 22,0,110,2026-10-29
+LUM-2026-0174,2026-10-21,Miradouro,Casa 4 kg @ 22; Kenya Kiambu 1 kg @ 30,0,118,
+LUM-2026-0175,2026-10-21,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-10-21
+LUM-2026-0176,2026-10-21,Pão de Cima,Casa 4 kg @ 22,0,88,2026-10-28
+LUM-2026-0177,2026-10-21,Café Vinte,Casa 6 kg @ 22,0,132,2026-10-25
+LUM-2026-0178,2026-10-21,Tasca do Rio,Casa 3 kg @ 22,0,66,2026-10-31
+LUM-2026-0179,2026-10-21,Estação,Casa 10 kg @ 22; Ribeira 3 kg @ 26,0,298,2026-11-04
+LUM-2026-0180,2026-10-21,Grão Fino,Ribeira 2 kg @ 26; Kenya Kiambu 3 kg @ 30,0,142,2026-10-26
+LUM-2026-0181,2026-10-21,Mercado 23,Casa 4 kg @ 22,0,88,2026-10-31
+LUM-2026-0182,2026-10-21,Sal & Brasa,Casa 5 kg @ 22,6,116,2026-10-30
+LUM-2026-0183,2026-10-28,Café Ponte,Casa 6 kg @ 22; Ribeira 3 kg @ 26,0,210,2026-11-20
+LUM-2026-0184,2026-10-28,Ponte Nova,Casa 6 kg @ 22,0,132,2026-11-06
+LUM-2026-0185,2026-10-28,Miradouro,Casa 3 kg @ 22; Burundi Kayanza 1 kg @ 29,0,95,2026-11-11
+LUM-2026-0186,2026-10-28,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-10-28
+LUM-2026-0187,2026-10-28,Leitaria Aurora,Casa 2 kg @ 22; Ribeira 3 kg @ 26,0,122,2026-11-10
+LUM-2026-0188,2026-10-28,Café Vinte,Casa 7 kg @ 22,0,154,2026-11-05
+LUM-2026-0189,2026-10-28,Tasca do Rio,Casa 4 kg @ 22,0,88,2026-11-04
+LUM-2026-0190,2026-10-28,Estação,Casa 9 kg @ 22; Ribeira 1 kg @ 26,0,224,2026-11-10
+LUM-2026-0191,2026-10-28,Grão Fino,Ribeira 3 kg @ 26; Burundi Kayanza 3 kg @ 29,0,165,2026-11-04
+LUM-2026-0192,2026-10-28,Mercado 23,Casa 5 kg @ 22,0,110,2026-11-06
+LUM-2026-0193,2026-10-28,Sal & Brasa,Casa 6 kg @ 22,6,138,2026-11-03
+LUM-2026-0194,2026-11-04,Café Ponte,Casa 6 kg @ 22; Ribeira 3 kg @ 26,0,210,
+LUM-2026-0195,2026-11-04,Ponte Nova,Casa 5 kg @ 22,0,110,2026-11-14
+LUM-2026-0196,2026-11-04,Miradouro,Casa 3 kg @ 22; Burundi Kayanza 2 kg @ 29,0,124,2026-11-26
+LUM-2026-0197,2026-11-04,Casa Bonjardim,Casa 9 kg @ 22,0,198,2026-11-04
+LUM-2026-0198,2026-11-04,Pão de Cima,Casa 5 kg @ 22,0,110,2026-11-10
+LUM-2026-0199,2026-11-04,Café Vinte,Casa 6 kg @ 22,0,132,2026-11-11
+LUM-2026-0200,2026-11-04,Estação,Casa 10 kg @ 22; Ribeira 2 kg @ 26,0,272,2026-11-18
+LUM-2026-0201,2026-11-04,Grão Fino,Ribeira 2 kg @ 26; Burundi Kayanza 1 kg @ 29,0,81,
+LUM-2026-0202,2026-11-04,Mercado 23,Casa 5 kg @ 22,0,110,2026-11-12
+LUM-2026-0203,2026-11-04,Sal & Brasa,Casa 6 kg @ 22,6,138,2026-11-13
+LUM-2026-0204,2026-11-11,Ponte Nova,Casa 5 kg @ 22,0,110,2026-11-20
+LUM-2026-0205,2026-11-11,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-11-11
+LUM-2026-0206,2026-11-11,Leitaria Aurora,Casa 2 kg @ 22; Ribeira 3 kg @ 26,0,122,2026-11-24
+LUM-2026-0207,2026-11-11,Pão de Cima,Casa 3 kg @ 22,0,66,2026-11-17
+LUM-2026-0208,2026-11-11,Café Vinte,Casa 6 kg @ 22,0,132,2026-11-19
+LUM-2026-0209,2026-11-11,Tasca do Rio,Casa 4 kg @ 22,0,88,2026-11-20
+LUM-2026-0210,2026-11-11,Estação,Casa 10 kg @ 22; Ribeira 1 kg @ 26,0,246,2026-11-25
+LUM-2026-0211,2026-11-11,Grão Fino,Ribeira 3 kg @ 26; Burundi Kayanza 2 kg @ 29,0,136,
+LUM-2026-0212,2026-11-11,Mercado 23,Casa 5 kg @ 22,0,110,2026-11-20
+LUM-2026-0213,2026-11-18,Café Ponte,Casa 6 kg @ 22; Ribeira 2 kg @ 26,0,184,
+LUM-2026-0214,2026-11-18,Ponte Nova,Casa 5 kg @ 22,0,110,2026-11-27
+LUM-2026-0215,2026-11-18,Miradouro,Casa 4 kg @ 22; Burundi Kayanza 1 kg @ 29,0,117,2026-12-02
+LUM-2026-0216,2026-11-18,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-11-18
+LUM-2026-0217,2026-11-18,Leitaria Aurora,Casa 4 kg @ 22; Ribeira 3 kg @ 26,0,166,2026-12-01
+LUM-2026-0218,2026-11-18,Pão de Cima,Casa 4 kg @ 22,0,88,2026-11-27
+LUM-2026-0219,2026-11-18,Café Vinte,Casa 6 kg @ 22,0,132,2026-11-26
+LUM-2026-0220,2026-11-18,Tasca do Rio,Casa 3 kg @ 22,0,66,2026-11-27
+LUM-2026-0221,2026-11-18,Estação,Casa 10 kg @ 22; Ribeira 3 kg @ 26,0,298,2026-12-02
+LUM-2026-0222,2026-11-18,Grão Fino,Ribeira 3 kg @ 26; Burundi Kayanza 2 kg @ 29,0,136,
+LUM-2026-0223,2026-11-18,Mercado 23,Casa 4 kg @ 22,0,88,2026-11-27
+LUM-2026-0224,2026-11-25,Café Ponte,Casa 6 kg @ 22; Ribeira 2 kg @ 26,0,184,
+LUM-2026-0225,2026-11-25,Ponte Nova,Casa 5 kg @ 22,0,110,2026-12-08
+LUM-2026-0226,2026-11-25,Miradouro,Casa 3 kg @ 22; Burundi Kayanza 1 kg @ 29,0,95,2026-12-09
+LUM-2026-0227,2026-11-25,Casa Bonjardim,Casa 8 kg @ 22,0,176,2026-11-25
+LUM-2026-0228,2026-11-25,Leitaria Aurora,Casa 3 kg @ 22; Ribeira 3 kg @ 26,0,144,2026-12-09
+LUM-2026-0229,2026-11-25,Pão de Cima,Casa 3 kg @ 22,0,66,2026-12-07
+LUM-2026-0230,2026-11-25,Café Vinte,Casa 6 kg @ 22,0,132,2026-12-09
+LUM-2026-0231,2026-11-25,Tasca do Rio,Casa 4 kg @ 22,0,88,2026-12-10
+LUM-2026-0232,2026-11-25,Estação,Casa 10 kg @ 22; Ribeira 2 kg @ 26,0,272,
+LUM-2026-0233,2026-11-25,Grão Fino,Ribeira 3 kg @ 26; Burundi Kayanza 2 kg @ 29,0,136,
+LUM-2026-0234,2026-11-25,Mercado 23,Casa 5 kg @ 22,0,110,
+LUM-2026-0235,2026-11-25,Sal & Brasa,Casa 6 kg @ 22,6,138,2026-12-04
+LUM-2026-0236,2026-12-02,Café Ponte,Casa 6 kg @ 22; Ribeira 3 kg @ 26,0,210,
+LUM-2026-0237,2026-12-02,Ponte Nova,Casa 5 kg @ 22,0,110,
+LUM-2026-0238,2026-12-02,Casa Bonjardim,Casa 9 kg @ 22,0,198,2026-12-02
+LUM-2026-0239,2026-12-02,Leitaria Aurora,Casa 2 kg @ 22; Ribeira 3 kg @ 26,0,122,
+LUM-2026-0240,2026-12-02,Pão de Cima,Casa 4 kg @ 22,0,88,
+LUM-2026-0241,2026-12-02,Café Vinte,Casa 6 kg @ 22,0,132,
+LUM-2026-0242,2026-12-02,Tasca do Rio,Casa 3 kg @ 22,0,66,
+LUM-2026-0243,2026-12-02,Estação,Casa 10 kg @ 22; Ribeira 1 kg @ 26,0,246,
+LUM-2026-0244,2026-12-02,Grão Fino,Ribeira 2 kg @ 26; Burundi Kayanza 1 kg @ 29,0,81,
+LUM-2026-0245,2026-12-02,Mercado 23,Casa 5 kg @ 22,0,110,
+LUM-2026-0246,2026-12-02,Sal & Brasa,Casa 6 kg @ 22,6,138,
+LUM-2026-0247,2026-12-09,Café Ponte,Casa 6 kg @ 22; Ribeira 3 kg @ 26,0,210,
+LUM-2026-0248,2026-12-09,Ponte Nova,Casa 5 kg @ 22,0,110,
+LUM-2026-0249,2026-12-09,Casa Bonjardim,Casa 9 kg @ 22,0,198,2026-12-09
+LUM-2026-0250,2026-12-09,Leitaria Aurora,Casa 2 kg @ 22; Ribeira 3 kg @ 26,0,122,
+LUM-2026-0251,2026-12-09,Pão de Cima,Casa 4 kg @ 22,0,88,
+LUM-2026-0252,2026-12-09,Café Vinte,Casa 6 kg @ 22,0,132,
+LUM-2026-0253,2026-12-09,Tasca do Rio,Casa 3 kg @ 22,0,66,
+LUM-2026-0254,2026-12-09,Estação,Casa 10 kg @ 22; Ribeira 1 kg @ 26,0,246,
+LUM-2026-0255,2026-12-09,Grão Fino,Ribeira 2 kg @ 26; Burundi Kayanza 1 kg @ 29,0,81,
+LUM-2026-0256,2026-12-09,Mercado 23,Casa 5 kg @ 22,0,110,
+LUM-2026-0257,2026-12-09,Sal & Brasa,Casa 6 kg @ 22,6,138,
