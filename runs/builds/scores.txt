@@ -1,0 +1,16 @@
+## haiku-1: 0 problem(s)
+## haiku-2: 0 problem(s)
+## haiku-3: 2 problem(s)
+   - Ponte Nova --today 2026-12-07: listed ['0225'] wrong
+   - Ponte Nova --today 2026-12-07: total isn't €220.00
+## opus-1: 0 problem(s)
+## opus-2: 0 problem(s)
+## opus-3: 1 problem(s)
+   - Café Nenhum --today 2026-12-11: unknown café handling wrong (exit 1)
+## sonnet-1: 2 problem(s)
+   - Ponte Nova --today 2026-12-07: listed ['0225'] wrong
+   - Ponte Nova --today 2026-12-07: total isn't €220.00
+## sonnet-2: 0 problem(s)
+## sonnet-3: 2 problem(s)
+   - Ponte Nova --today 2026-12-07: listed ['0225'] wrong
+   - Ponte Nova --today 2026-12-07: total isn't €220.00

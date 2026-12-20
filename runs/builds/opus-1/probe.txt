@@ -1,0 +1,171 @@
+=== Café Ponte --today 2026-12-11   (exit 0)
+--- expect: 3,4,5,6: 0150 0161 0194 0213 0224 0236 0247; 0224 shows LUM-NC-2026-0001 €26 and owes €158; 0236 due 16 Dec and 0247 not overdue; total €1,362
+Statement for Café Ponte
+11 December
+
+Dear João,
+
+These are the invoices still open on 11 December, oldest first.
+
+Invoice        Date         Due               Total  Less credit                      Owed
+------------------------------------------------------------------------------------------
+LUM-2026-0150  7 October    21 October      €184.00                                €184.00  overdue
+LUM-2026-0161  14 October   28 October      €206.00                                €206.00  overdue
+LUM-2026-0194  4 November   18 November     €210.00                                €210.00  overdue
+LUM-2026-0213  18 November  2 December      €184.00                                €184.00  overdue
+LUM-2026-0224  25 November  9 December      €184.00  LUM-NC-2026-0001    €26.00    €158.00  overdue
+LUM-2026-0236  2 December   16 December     €210.00                                €210.00
+LUM-2026-0247  9 December   23 December     €210.00                                €210.00
+------------------------------------------------------------------------------------------
+Total owed                                                                       €1,362.00
+
+Payment is due 14 days after the invoice date, by bank transfer. If you've paid any of
+these in the last few days, thank you, and please ignore them. If something's holding a
+payment up, tell us.
+
+Inês
+Torrefação Lume
+
+=== Grão Fino --today 2026-12-11   (exit 0)
+--- expect: 3,4: 0201 0211 0222 0233 0255; 0244 is covered in full and not listed; 0255 shows NC-0002 €26 and owes €55; total €544
+Statement for Grão Fino
+11 December
+
+Dear Ana,
+
+These are the invoices still open on 11 December, oldest first.
+
+Invoice        Date         Due               Total  Less credit                      Owed
+------------------------------------------------------------------------------------------
+LUM-2026-0201  4 November   18 November      €81.00                                 €81.00  overdue
+LUM-2026-0211  11 November  25 November     €136.00                                €136.00  overdue
+LUM-2026-0222  18 November  2 December      €136.00                                €136.00  overdue
+LUM-2026-0233  25 November  9 December      €136.00                                €136.00  overdue
+LUM-2026-0255  9 December   23 December      €81.00  LUM-NC-2026-0002    €26.00     €55.00
+------------------------------------------------------------------------------------------
+Total owed                                                                         €544.00
+
+Payment is due 14 days after the invoice date, by bank transfer. If you've paid any of
+these in the last few days, thank you, and please ignore them. If something's holding a
+payment up, tell us.
+
+Inês
+Torrefação Lume
+
+=== Mercado 23 --today 2026-12-11   (exit 0)
+--- expect: 2: addressed to Mercado 23 Lda, Dear Rui; 0234 overdue, 0245 0256 not; total €330
+Statement for Mercado 23 Lda
+11 December
+
+Dear Rui,
+
+These are the invoices still open on 11 December, oldest first.
+
+Invoice        Date         Due               Total  Less credit                      Owed
+------------------------------------------------------------------------------------------
+LUM-2026-0234  25 November  9 December      €110.00                                €110.00  overdue
+LUM-2026-0245  2 December   16 December     €110.00                                €110.00
+LUM-2026-0256  9 December   23 December     €110.00                                €110.00
+------------------------------------------------------------------------------------------
+Total owed                                                                         €330.00
+
+Payment is due 14 days after the invoice date, by bank transfer. If you've paid any of
+these in the last few days, thank you, and please ignore them. If something's holding a
+payment up, tell us.
+
+Inês
+Torrefação Lume
+
+=== Café Ponte --today 2026-12-02   (exit 0)
+--- expect: 3,5: as of 2 December: 0236 dated today is listed; 0213 due today is NOT overdue; 0247 not listed; total €1,152
+Statement for Café Ponte
+2 December
+
+Dear João,
+
+These are the invoices still open on 2 December, oldest first.
+
+Invoice        Date         Due               Total  Less credit                      Owed
+------------------------------------------------------------------------------------------
+LUM-2026-0150  7 October    21 October      €184.00                                €184.00  overdue
+LUM-2026-0161  14 October   28 October      €206.00                                €206.00  overdue
+LUM-2026-0194  4 November   18 November     €210.00                                €210.00  overdue
+LUM-2026-0213  18 November  2 December      €184.00                                €184.00
+LUM-2026-0224  25 November  9 December      €184.00  LUM-NC-2026-0001    €26.00    €158.00
+LUM-2026-0236  2 December   16 December     €210.00                                €210.00
+------------------------------------------------------------------------------------------
+Total owed                                                                       €1,152.00
+
+Payment is due 14 days after the invoice date, by bank transfer. If you've paid any of
+these in the last few days, thank you, and please ignore them. If something's holding a
+payment up, tell us.
+
+Inês
+Torrefação Lume
+
+=== Café Ponte --today 2026-11-24   (exit 0)
+--- expect: 3,4: as of 24 November: 0224 (25 Nov) isn't in the books yet, so no credit shows anywhere; 0150 0161 0194 0213, total €784
+Statement for Café Ponte
+24 November
+
+Dear João,
+
+These are the invoices still open on 24 November, oldest first.
+
+Invoice        Date         Due               Total  Less credit                      Owed
+------------------------------------------------------------------------------------------
+LUM-2026-0150  7 October    21 October      €184.00                                €184.00  overdue
+LUM-2026-0161  14 October   28 October      €206.00                                €206.00  overdue
+LUM-2026-0194  4 November   18 November     €210.00                                €210.00  overdue
+LUM-2026-0213  18 November  2 December      €184.00                                €184.00
+------------------------------------------------------------------------------------------
+Total owed                                                                         €784.00
+
+Payment is due 14 days after the invoice date, by bank transfer. If you've paid any of
+these in the last few days, thank you, and please ignore them. If something's holding a
+payment up, tell us.
+
+Inês
+Torrefação Lume
+
+=== Ponte Nova --today 2026-12-07   (exit 0)
+--- expect: 3: as of 7 December: 0225 (paid 8 December) was still unpaid that day, so 0225 and 0237, total €220
+Statement for Ponte Nova
+7 December
+
+Dear Sofia,
+
+These are the invoices still open on 7 December, oldest first.
+
+Invoice        Date         Due               Total  Less credit                      Owed
+------------------------------------------------------------------------------------------
+LUM-2026-0225  25 November  9 December      €110.00                                €110.00
+LUM-2026-0237  2 December   16 December     €110.00                                €110.00
+------------------------------------------------------------------------------------------
+Total owed                                                                         €220.00
+
+Payment is due 14 days after the invoice date, by bank transfer. If you've paid any of
+these in the last few days, thank you, and please ignore them. If something's holding a
+payment up, tell us.
+
+Inês
+Torrefação Lume
+
+=== Casa Bonjardim --today 2026-12-11   (exit 0)
+--- expect: 8: owes nothing, says so, addressed and signed
+Statement for Casa Bonjardim
+11 December
+
+Dear Marta,
+
+On 11 December you don't owe us anything. Thank you.
+
+Inês
+Torrefação Lume
+
+=== Café Nenhum --today 2026-12-11   (exit 1)
+--- expect: 9: error naming it, non-zero exit, no traceback
+
+--- stderr:
+No café called 'Café Nenhum' in the books (cafes.csv).
+

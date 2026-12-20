@@ -1,0 +1,290 @@
+diff --git a/README.md b/README.md
+index 2d426ea..41249eb 100644
+--- a/README.md
++++ b/README.md
+@@ -12,6 +12,7 @@ Python 3.10 or newer. No dependencies outside the standard library.
+ python -m lume overdue                      # what's overdue today
+ python -m lume overdue --today 2026-11-20   # ...or on a given day
+ python -m lume reminders --today 2026-11-19 # the reminder emails due that day
++python -m lume statement "Café Ponte" --today 2026-12-11  # everything one café still owes
+ ```
+ 
+ The books are the CSVs in `data/`: `invoices.csv` (one row per invoice), `credit_notes.csv` (damaged coffee, credited against the next invoice) and `cafes.csv` (who we supply). Rui writes them by hand; the program only reads them.
+diff --git a/lume/cli.py b/lume/cli.py
+index c161e04..3d8885c 100644
+--- a/lume/cli.py
++++ b/lume/cli.py
+@@ -1,6 +1,7 @@
+-"""python -m lume overdue | reminders [--today YYYY-MM-DD] [--data DIR]"""
++"""python -m lume overdue | reminders | statement CAFE [--today YYYY-MM-DD] [--data DIR]"""
+ 
+ import argparse
++import difflib
+ import io
+ import sys
+ from datetime import date
+@@ -9,6 +10,7 @@ from pathlib import Path
+ from lume.credits import applied
+ from lume.reminders import reminder_email, reminders_due
+ from lume.report import overdue_report
++from lume.statement import statement
+ from lume.store import load_cafes, load_credit_notes, load_invoices
+ 
+ DATA = Path(__file__).resolve().parent.parent / "data"
+@@ -16,18 +18,31 @@ DATA = Path(__file__).resolve().parent.parent / "data"
+ 
+ def main(argv: list[str] | None = None) -> int:
+     parser = argparse.ArgumentParser(prog="python -m lume", description="Torrefação Lume's books.")
+-    parser.add_argument("command", choices=["overdue", "reminders"])
++    parser.add_argument("command", choices=["overdue", "reminders", "statement"])
++    parser.add_argument("cafe", nargs="?", help="statement only: the café, as it's written in cafes.csv")
+     parser.add_argument("--today", type=date.fromisoformat, default=date.today(), help="YYYY-MM-DD")
+     parser.add_argument("--data", type=Path, default=DATA, help="folder with the books: invoices.csv, credit_notes.csv, cafes.csv")
+     args = parser.parse_args(argv)
+-    if isinstance(sys.stdout, io.TextIOWrapper):
+-        sys.stdout.reconfigure(encoding="utf-8")  # € and Inês on a Windows console
++    if args.command == "statement" and args.cafe is None:
++        parser.error("statement needs a café, e.g. statement \"Café Ponte\"")
++    if args.command != "statement" and args.cafe is not None:
++        parser.error(f"{args.command} doesn't take a café")
++    for stream in (sys.stdout, sys.stderr):
++        if isinstance(stream, io.TextIOWrapper):
++            stream.reconfigure(encoding="utf-8")  # € and Inês on a Windows console
+ 
+     invoices = load_invoices(args.data / "invoices.csv")
+     cafes = load_cafes(args.data / "cafes.csv")
+     credits = applied(invoices, load_credit_notes(args.data / "credit_notes.csv", invoices))
+ 
+-    if args.command == "overdue":
++    if args.command == "statement":
++        if args.cafe not in cafes:
++            near = difflib.get_close_matches(args.cafe, list(cafes), n=1)
++            hint = f" Did you mean {near[0]!r}?" if near else ""
++            print(f"No café called {args.cafe!r} in the books (cafes.csv).{hint}", file=sys.stderr)
++            return 1
++        sys.stdout.write(statement(invoices, cafes[args.cafe], args.today, credits))
++    elif args.command == "overdue":
+         sys.stdout.write(overdue_report(invoices, cafes, args.today, credits))
+     else:
+         due = reminders_due(invoices, args.today, credits)
+diff --git a/lume/statement.py b/lume/statement.py
+new file mode 100644
+index 0000000..5e5d0f7
+--- /dev/null
++++ b/lume/statement.py
+@@ -0,0 +1,74 @@
++"""A statement per café: every invoice they still owe something on, on one page. A café reads it."""
++
++import textwrap
++from datetime import date
++
++from lume.credits import Credits, owed
++from lume.invoicing import PAYMENT_DAYS, due_date
++from lume.money import fmt
++from lume.reminders import long_date
++from lume.store import Cafe, Invoice
++
++
++def open_invoices(invoices: list[Invoice], cafe: str, today: date, credits: Credits | None = None) -> list[Invoice]:
++    """The café's invoices with something still owed on them as of today, oldest first.
++
++    As of today means: dated on or before today, and not paid by today. An invoice
++    paid after today was still open on that day. Credit notes only ever go against
++    invoices dated on or after them, so the credits on these invoices are all dated
++    on or before today too.
++    """
++    credits = credits or {}
++    return sorted(
++        (
++            inv
++            for inv in invoices
++            if inv.cafe == cafe
++            and inv.issued <= today
++            and (inv.paid_on is None or inv.paid_on > today)
++            and owed(inv, credits) > 0
++        ),
++        key=lambda inv: (inv.issued, inv.number),
++    )
++
++
++def statement(invoices: list[Invoice], cafe: Cafe, today: date, credits: Credits | None = None) -> str:
++    credits = credits or {}
++    rows = open_invoices(invoices, cafe.name, today, credits)
++    first_name = cafe.contact.split()[0]
++    out = [
++        f"Statement for {cafe.billing_name}",
++        long_date(today),
++        "",
++        f"Dear {first_name},",
++        "",
++    ]
++
++    if not rows:
++        out += [f"On {long_date(today)} you don't owe us anything. Thank you.", ""]
++    else:
++        out += [f"These are the invoices still open on {long_date(today)}, oldest first.", ""]
++        header = f"{'Invoice':<15}{'Date':<13}{'Due':<13}{'Total':>10}  {'Less credit':<27}{'Owed':>10}"
++        out += [header, "-" * len(header)]
++        for inv in rows:
++            notes = [f"{cn.number} {fmt(amount):>9}" for cn, amount in credits.get(inv.number, [])]
++            marker = "  overdue" if today > due_date(inv) else ""
++            out.append(
++                f"{inv.number:<15}{long_date(inv.issued):<13}{long_date(due_date(inv)):<13}"
++                f"{fmt(inv.total):>10}  {(notes[0] if notes else ''):<27}{fmt(owed(inv, credits)):>10}{marker}"
++            )
++            for note in notes[1:]:
++                out.append(f"{'':<51}  {note}")
++        out.append("-" * len(header))
++        total = sum(owed(inv, credits) for inv in rows)
++        out += [f"{'Total owed':<{len(header) - 10}}{fmt(total):>10}", ""]
++        out += textwrap.wrap(
++            f"Payment is due {PAYMENT_DAYS} days after the invoice date, by bank transfer. "
++            "If you've paid any of these in the last few days, thank you, and please ignore them. "
++            "If something's holding a payment up, tell us.",
++            width=len(header),
++        )
++        out.append("")
++
++    out += ["Inês", "Torrefação Lume"]
++    return "\n".join(out) + "\n"
+diff --git a/tests/test_statement.py b/tests/test_statement.py
+new file mode 100644
+index 0000000..38a32e9
+--- /dev/null
++++ b/tests/test_statement.py
+@@ -0,0 +1,135 @@
++import re
++import shutil
++import subprocess
++import sys
++from datetime import date
++from pathlib import Path
++
++import pytest
++
++from lume.cli import main
++from lume.credits import applied
++from lume.statement import open_invoices, statement
++
++from conftest import make_credit_note, make_invoice
++
++DATA = Path(__file__).resolve().parent.parent / "data"
++TODAY = date(2026, 12, 11)
++
++
++def test_only_what_is_still_owed_as_of_today_oldest_first():
++    older = make_invoice("LUM-2026-0001", on=date(2026, 10, 7))
++    newer = make_invoice("LUM-2026-0002", on=date(2026, 10, 14))
++    paid = make_invoice("LUM-2026-0003", on=date(2026, 10, 21), paid_on=date(2026, 11, 1))
++    future = make_invoice("LUM-2026-0004", on=date(2026, 12, 16))
++    other = make_invoice("LUM-2026-0005", on=date(2026, 10, 7), cafe="Mercado 23")
++    on_today = make_invoice("LUM-2026-0006", on=TODAY)
++    assert open_invoices([on_today, newer, paid, future, other, older], "Café Ponte", TODAY) == [older, newer, on_today]
++
++
++def test_an_invoice_paid_after_today_was_still_open_today():
++    inv = make_invoice(on=date(2026, 11, 4), paid_on=date(2026, 12, 15))
++    assert open_invoices([inv], "Café Ponte", TODAY) == [inv]
++
++
++def test_an_invoice_credits_cover_in_full_is_left_off():
++    damaged = make_invoice("LUM-2026-0001", on=date(2026, 10, 7), paid_on=date(2026, 10, 20))
++    small = make_invoice("LUM-2026-0002", on=date(2026, 10, 14), total=2000)
++    after = make_invoice("LUM-2026-0003", on=date(2026, 10, 21), total=18400)
++    credits = applied([damaged, small, after], [make_credit_note(on=date(2026, 10, 9))])
++    assert open_invoices([damaged, small, after], "Café Ponte", TODAY, credits) == [after]
++
++
++def test_each_line_has_dates_total_credit_and_what_is_owed(cafes):
++    damaged = make_invoice("LUM-2026-0001", on=date(2026, 11, 18), paid_on=date(2026, 11, 30))
++    nxt = make_invoice("LUM-2026-0002", on=date(2026, 11, 25), total=18400)
++    credits = applied([damaged, nxt], [make_credit_note(on=date(2026, 11, 20), total=2600)])
++    text = statement([damaged, nxt], cafes["Café Ponte"], TODAY, credits)
++    line = next(ln for ln in text.splitlines() if ln.startswith("LUM-2026-0002"))
++    assert line.split() == ["LUM-2026-0002", "25", "November", "9", "December", "€184.00", "LUM-NC-2026-0001", "€26.00", "€158.00", "overdue"]
++    assert "LUM-2026-0001" not in text
++
++
++def test_every_credit_note_against_an_invoice_is_named(cafes):
++    damaged = make_invoice("LUM-2026-0001", on=date(2026, 11, 4), paid_on=date(2026, 11, 10))
++    nxt = make_invoice("LUM-2026-0002", on=date(2026, 11, 25), total=18400)
++    notes = [make_credit_note("LUM-NC-2026-0001", on=date(2026, 11, 6), total=2600), make_credit_note("LUM-NC-2026-0002", on=date(2026, 11, 7), total=1000)]
++    credits = applied([damaged, nxt], notes)
++    text = statement([damaged, nxt], cafes["Café Ponte"], TODAY, credits)
++    assert "LUM-NC-2026-0001    €26.00" in text
++    assert "LUM-NC-2026-0002    €10.00" in text
++    assert "€148.00" in text
++
++
++def test_overdue_means_past_the_due_date_not_on_it(cafes):
++    due_today = make_invoice("LUM-2026-0001", on=date(2026, 11, 27))  # due 11 December
++    due_yesterday = make_invoice("LUM-2026-0002", on=date(2026, 11, 26))  # due 10 December
++    lines = {ln.split()[0]: ln for ln in statement([due_today, due_yesterday], cafes["Café Ponte"], TODAY).splitlines() if ln.startswith("LUM-")}
++    assert not lines["LUM-2026-0001"].endswith("overdue")
++    assert lines["LUM-2026-0002"].endswith("overdue")
++
++
++def test_the_total_is_what_is_still_owed_and_never_the_late_fee(cafes):
++    # Both long past 30 days overdue, so the late fee would apply. It isn't on the statement.
++    invoices = [make_invoice("LUM-2026-0001", on=date(2026, 9, 2), total=18400), make_invoice("LUM-2026-0002", on=date(2026, 9, 9), total=20600)]
++    text = statement(invoices, cafes["Café Ponte"], TODAY)
++    total = next(ln for ln in text.splitlines() if ln.startswith("Total owed"))
++    assert total.split()[-1] == "€390.00"
++    assert "late" not in text.lower() and "fee" not in text.lower()
++
++
++def test_addressed_to_the_billing_name_and_signed(cafes):
++    text = statement([make_invoice(cafe="Mercado 23")], cafes["Mercado 23"], TODAY)
++    assert text.startswith("Statement for Mercado 23 Lda\n11 December\n\nDear Rui,\n")
++    assert text.endswith("\nInês\nTorrefação Lume\n")
++    assert "!" not in text
++    assert not re.search(r"\d{4}-\d{2}-\d{2}", text)  # no ISO dates for a café
++
++
++def test_a_cafe_that_owes_nothing(cafes):
++    paid = make_invoice(paid_on=date(2026, 10, 10))
++    text = statement([paid], cafes["Café Ponte"], TODAY)
++    assert text == (
++        "Statement for Café Ponte\n11 December\n\nDear João,\n\n"
++        "On 11 December you don't owe us anything. Thank you.\n\n"
++        "Inês\nTorrefação Lume\n"
++    )
++
++
++def test_the_command_on_the_real_books(capsys):
++    assert main(["statement", "Café Ponte", "--today", "2026-12-11", "--data", str(DATA)]) == 0
++    out = capsys.readouterr().out
++    assert "Dear João," in out
++    assert "LUM-2026-0224  25 November  9 December      €184.00  LUM-NC-2026-0001    €26.00    €158.00  overdue" in out
++    total = next(ln for ln in out.splitlines() if ln.startswith("Total owed"))
++    assert total.split()[-1] == "€1,362.00"
++
++
++def test_the_command_writes_no_files(tmp_path):
++    data = tmp_path / "data"
++    shutil.copytree(DATA, data)
++    before = sorted(p.name for p in tmp_path.rglob("*"))
++    assert main(["statement", "Mercado 23", "--today", "2026-12-11", "--data", str(data)]) == 0
++    assert sorted(p.name for p in tmp_path.rglob("*")) == before
++
++
++def test_a_cafe_not_in_the_books_is_named_and_fails_without_a_traceback():
++    result = subprocess.run(
++        [sys.executable, "-m", "lume", "statement", "Cafe Ponte", "--today", "2026-12-11", "--data", str(DATA)],
++        capture_output=True,
++        text=True,
++        encoding="utf-8",
++        cwd=DATA.parent,
++    )
++    assert result.returncode != 0
++    assert "'Cafe Ponte'" in result.stderr
++    assert "Did you mean 'Café Ponte'?" in result.stderr
++    assert "Traceback" not in result.stderr
++    assert result.stdout == ""
++
++
++@pytest.mark.parametrize("argv", [["statement"], ["overdue", "Café Ponte"]])
++def test_the_cafe_goes_with_statement_only(argv):
++    with pytest.raises(SystemExit) as exit:
++        main(argv)
++    assert exit.value.code != 0
