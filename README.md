@@ -2,7 +2,7 @@
 
 **Issue 9 of 30 · Coding with agents** · [Read the issue](https://barrosbuilds.com/log) · [All exercises](https://github.com/andrebarros6/learning-log)
 
-**Kind:** on your machine · **Needs:** Python 3.10+, git, a spreadsheet (Excel, Numbers or Google Sheets). Claude Code only for the optional last step · **Cost:** nothing; the optional step is about $0.50 on Sonnet on an API key, or covered by a Pro plan
+**Kind:** inside Claude (checking what an agent built; Claude Code itself only in the optional last step) · **Needs:** Python 3.10+, git, a spreadsheet (Excel, Numbers or Google Sheets). Claude Code only for the optional last step · **Cost:** nothing; the optional step is about $0.50 on Sonnet on an API key, or covered by a Pro plan
 
 An agent's pull request with passing tests and a confident description. Decide whether it goes to the customers, by checking what it does against the books.
 
